@@ -1,0 +1,20 @@
+{
+  "name": "envpool",
+  "package": "envpool",
+  "version": "1.0.0",
+  "title": "مكتبة envpool — مكتبة envpool للغة APL للغة APL",
+  "description": "مكتبة envpool للغة APL. كلمات عربية للغة APL تلف حزمة envpool.",
+  "entry": "envpool_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "envpool"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "envpool"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-envpool"
+}
